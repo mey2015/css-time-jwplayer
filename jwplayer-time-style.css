@@ -3,11 +3,6 @@
     padding: 0;
 }
 
-body {
-    height: 100dvh;
-    background-color: #000;
-}
-
 .popup {
     position: fixed;
     top: 50%;
